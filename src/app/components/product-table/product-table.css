@@ -1,0 +1,39 @@
+.table-container {
+  width: 90%;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #333;
+  color: white;
+}
+
+.center-text {
+  text-align: center;
+}
+
+.badge {
+  padding: 5px 10px;
+  border-radius: 15px;
+  color: white;
+  font-weight: bold;
+  font-size: 0.8rem;
+  display: inline-block;
+}
+
+.low { background-color: #28a745; }   
+.medium { background-color: #ffc107; color: #333; } 
+.high { background-color: #dc3545; }  
