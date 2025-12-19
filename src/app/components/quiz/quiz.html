@@ -1,0 +1,12 @@
+<div style="text-align: center; margin-top: 20px;">
+  <h2>Інтерактивний опитувальник</h2>
+  
+  <app-question [question]="currentQuestion"></app-question>
+
+  <br>
+
+  <button (click)="checkAnswer()" 
+          style="padding: 10px 20px; font-size: 16px; cursor: pointer; background: #333; color: white; border: none; border-radius: 5px;">
+    Показати відповідь
+  </button>
+</div>

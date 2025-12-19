@@ -1,0 +1,30 @@
+.question-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 8px;
+  background: white;
+  width: 400px;
+  margin: 0 auto;
+}
+
+.options-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.options-list li {
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #eee;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.options-list li:hover { background-color: #f0f0f0; }
+
+.options-list li.selected { background-color: #d1e7dd; border-color: #badbcc; }
+
+.options-list li.correct { background-color: #198754 !important; color: white; }
+
+.options-list li.wrong { background-color: #dc3545 !important; color: white; }

@@ -1,0 +1,15 @@
+<div class="question-card">
+  <h3>{{ question.text }}</h3>
+  
+  <ul class="options-list">
+    <li *ngFor="let opt of question.options" 
+        (click)="selectOption(opt)"
+        [class.selected]="opt === selectedOption"
+        [class.correct]="isAnswerShown && opt === question.correctAnswer"
+        [class.wrong]="isAnswerShown && opt === selectedOption && opt !== question.correctAnswer">
+      {{ opt }}
+    </li>
+  </ul>
+
+  <p *ngIf="selectedOption && !isAnswerShown">Ви обрали: <b>{{ selectedOption }}</b></p>
+</div>
